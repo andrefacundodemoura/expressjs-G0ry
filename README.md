@@ -1,26 +1,49 @@
-# ExpressJS API Example
+# ExpressJS TypeScript API Starter
 
-This example starts an [ExpressJS](https://expressjs.com/) server written in [TypeScript](https://www.typescriptlang.org/).
+[🇺🇸 English](README.md) | [🇧🇷 Português](README.pt-BR.md)
 
-[![Deploy on Railway](https://railway.app/button.svg)](https://railway.app/template/n_2mnn?referralCode=matt)
+A minimal Express 4 API starter written in TypeScript. It exposes a health-check route and a versioned example endpoint.
 
-## ✨ Features
+## Endpoints
 
-- Express
+- `GET /` — returns `{ "status": "ok" }`
+- `GET /api/v1/hello` — returns a simple hello-world JSON response
+
+## Technologies
+
+- Node.js
+- Express 4
 - TypeScript
+- CORS
+- dotenv
+- Nodemon
 
-## 💁‍♀️ How to use
+## Install and run
 
-- Install dependencies `yarn`
-- Connect to your Railway project `railway link`
-- Start the development server `railway run yarn dev`
+```bash
+yarn
+yarn dev
+```
 
-## 📝 Notes
+The server listens on port 3333 by default, or the port supplied through the `PORT` environment variable.
 
-The server started simply returns a healthcheck `status: "ok"` payload in JSON. The server code is located in `src/index.ts`.
+## Build
 
-A versioned API route is available in `src/api.ts` and example function `hello` at `/api/v1/hello`.
+```bash
+yarn build
+yarn start
+```
 
-## 👏 Thanks
+The build uses the repository's TypeScript configuration and the production start script runs the compiled output.
 
-- [Faraz Patankar](https://github.com/FarazPatankar) / Railway team for the [original template](https://github.com/railwayapp-templates/expressjs)
+## Configuration
+
+A sample `.env.example` is included. Copy it to `.env` and configure the required values. Do not commit real secrets.
+
+## Project status
+
+This is a small starter/template API rather than a complete business application. It is closely related to the `expressjs` repository but does not include that repository's legacy MySQL event-tracking module.
+
+## License
+
+The package metadata declares MIT. See the repository's license terms before redistribution.
